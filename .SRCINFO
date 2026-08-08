@@ -1,0 +1,14 @@
+pkgbase = niribinds-git
+	pkgdesc = Search Niri Keybinds in TUI browser and launcher
+	pkgver = 1.0.0
+	pkgrel = 1
+	url = https://github.com/thederpykrafter/niribinds
+	arch = any
+	license = MIT
+	makedepends = git
+	depends = python
+	depends = niri
+	source = git+https://github.com/thederpykrafter/niribinds.git
+	sha256sums = SKIP
+
+pkgname = niribinds-git

@@ -1,0 +1,8 @@
+# Block downloaded source files and build folders
+/src/
+/pkg/
+
+# Block compiled packages and log files
+*.tar.xz
+*.tar.zst
+*.log
