@@ -13,7 +13,7 @@ source=("git+${url}.git")
 sha256sums=('SKIP')
 
 package() {
-    install -Dm755 "${srcdir}/${pkgname}/${pkgname}" "${pkgdir}/usr/bin/${pkgname}"
+    install -Dm755 "${srcdir}/${_pyname}/${_pyname}.py" "${pkgdir}/usr/bin/${_pyname}"
 
-    install -Dm644 "${srcdir}/${pkgname}/LICENSE" "${pkgdir}/usr/share/licenses/${pkgname}/LICENSE"
+    install -Dm644 "${srcdir}/${_pyname}/LICENSE" "${pkgdir}/usr/share/licenses/${_pyname}/LICENSE"
 }
