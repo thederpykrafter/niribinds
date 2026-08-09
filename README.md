@@ -9,7 +9,7 @@
 ```sh
 git clone https://github.com/thederpykrafter/niribinds.git
 cd niribinds
-makepkg -si
+makepkg -sci
 ```
 
 ## Usage
